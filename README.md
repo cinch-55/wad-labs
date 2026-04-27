@@ -20,21 +20,21 @@ php/
 
 ## The Adventurer (Me)
 
-<h2 align="center">YOUR_NAME</h2>
+<h2 align="center">Mark kiprono</h2>
 <table>
   <tbody>
     <tr>
       <td><b>Information</b></td>
       <td width="50%" rowspan="4">
-        <img alt="Photo" src="assets/images/REPLACE_WITH_IMAGE_NAME.EXT" />
+        <img alt="Photo" src="c:\Users\koech\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\LocalState\sessions\856847E20111DC7191BA9CB1ACC2A95977881C1A\transfers\2026-17\WhatsApp Image 2026-04-27 at 19.08.15.jpeg" />
       </td>
     </tr>
     <tr>
       <td>
         <ul>
-          <li>YOUR_PREFERRED_NAME (How should I call you)</li>
-          <li>YOUR_STRATHMORE_Admission_number</li>
-          <li>YOUR_STRATHMORE_EMAIL</li>
+          <li>Mark</li>
+          <li>222550</li>
+          <li>mark.kiprono@starthmore.edu</li>
         </ul>
       </td>
     </tr>
