@@ -26,7 +26,7 @@ php/
     <tr>
       <td><b>Information</b></td>
       <td width="50%" rowspan="4">
-      <img src="c:\Users\koech\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\LocalState\sessions\856847E20111DC7191BA9CB1ACC2A95977881C1A\transfers\2026-18\WhatsApp Image 2026-04-29 at 17.52.54.jpeg" alt="My profile" />
+      <img src="c:\Users\koech\Downloads\WhatsApp Image 2026-04-29 at 17.52.54.jpeg" alt="My profile" />
       </td>
     </tr>
     <tr>
