@@ -13,13 +13,44 @@
     <title>GTA VI</title>
     <!--other elements go here-->
     <!--styles, scripts, favicon--->
+
+     <!--embedded elements-->
+    <style>
+    </style>
+    <!--link to external css file-->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* an element selector */
+        /* example h1, we are selecting all heading one's on this page */
+        /*<h1>  h1 <div>, main, p, footer*/
+        /*onne or many */
+        /*person*/
+
+        h1 {
+            color: blue;
+            font-size: 48px;
+        }
+         /* an class selector */
+         /* class can have many elements with class of .section-heading */
+         /* one or many elements can share the same class */
+         /* bbit */
+         .section-heading {
+            color: green;
+            
+        }
+            /* an id selector */
+            /* id should be unique to one element on the page */
+            /*222550*/
+            #about {
+                background-color:aliceblue;
+                
+            }
+    </style>
 </head>
 <!6. the body element contains the content of the document-->
 <body>
-<!-- Add header semantic tag -->
-<!-- Add main heading -->
-<!-- Make "Rockstar Games" bold -->
- <header>
+>
+ <header style="background-color: lightcoral;">
     <h1>Grand Theft Auto VI</h1>
     <p><!--paragraph text-->
         The next generation open-world crime game by Rockstar Games.
@@ -51,14 +82,14 @@ Navigation
 <main>
 
     <section id="about" name="about">
-       <h2>About the Game</h2> 
+       <h2 class="section heaading">About the Game</h2> 
     <p>
         <b>GTA 6</b> is expected to take players back to <i>Vice City</i> with a massive open world, new characters, and improved gameplay mechanics.
     </p>        
     </section>
 
     <section id="features" name="features">
-    <h2>Expected Features</h2> 
+    <h2 class="section heading">Expected Features</h2> 
     <h4></h4>
     <ul><!--unordered list-->
         <li>Open world exploration</li>
@@ -75,7 +106,7 @@ Navigation
     </ol>
     </section>
     <section id="characters" name="characters">
-        <h2>Main Characters</h2>
+        <h2 class="section heading">Main Characters</h2>
         <article>
             <h5>Lucia</h5>
             <p>
