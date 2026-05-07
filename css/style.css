@@ -1,0 +1,24 @@
+/*an external css file*/
+#features {
+    background-color: beige;
+}
+body,header, h1, section {
+    border-style: dotted;
+    border-color: turquoise;
+    border-width: 2px;
+}
+h1 {
+    /*long hand*/
+    paddding-top: 10px;
+    padding-bottom:10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    /*short hand*/
+    padding: 10px;
+    /*TRouBLe*/
+    padding: 5px 10px 13px 50px;
+
+    /*this applies tomall the four margins */
+    margin: 10px;
+
+}
