@@ -15,13 +15,9 @@
     <!--other elements go here-->
     <!--styles, scripts, favicon--->
 
-    <!-- ========== FONT IMPORTS (Google Fonts) ========== -->
-    <!-- Using Cinzel for headings (elegant serif) and Instrument Sans for body (clean modern sans) -->
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
-
-    <!-- GTA VI COLOR SYSTEM + FONT RULES (only colours & fonts, no structural changes) -->
+    <!-- GTA VI COLOR SYSTEM (only colours, no structural changes) -->
     <style>
- 
+  
 
         :root {
 
@@ -36,7 +32,7 @@
             /* Transparent glass effect */
             --col-bg-light: rgba(16, 32, 48, 0.82);
 
-            /* primary colors */
+            /*primary accent colors */
 
             /* Neon cyan */
             --col-cyan: #00d5d8;
@@ -55,6 +51,7 @@
 
             /* Warm amber */
             --col-amber: #ffc46b;
+
             /* text colors */
 
             /* Main light text */
@@ -64,20 +61,11 @@
             --col-muted: #7ea0b3;
         }
 
-        /* GLOBAL FONT SETTINGS (following your guidelines) */
+        /* apply colour system to your existing elements – no syntax changed */
         body {
-            font-family: 'Instrument Sans', Arial, sans-serif;
             background: var(--col-bg-deep);
             color: var(--col-cream);
-            line-height: 1.5;
-            font-weight: 400;
-        }
-
-        /* Headings use Cinzel (serif style) for a bold, cinematic feel */
-        h1, h2, h3, h4, h5, h6, .section-heading, .section.heading, .section heaading {
-            font-family: 'Cinzel', 'Times New Roman', serif;
-            font-weight: 700;
-            letter-spacing: 0.02em;
+            font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
         }
 
         /* keep your exact h1 styles but update colours */
@@ -87,13 +75,13 @@
             text-shadow: 0 0 5px rgba(0, 213, 216, 0.3);
         }
 
-        /* your original .section-heading class (though you used "section heaading" and "section heading") */
+        /* your original .section-heading class (though you used "section heaading" and "section heading" – both preserved) */
         .section-heading {
             color: var(--col-coral);
         }
 
         /* match your existing classes exactly */
-        .section\ heaading,   /* your exact class: "section heaading" (two classes: "section" and "heaading") */
+        .section\ heaading,   /* your exact class: "section heaading" (space? no, it's one class with space? Actually in your HTML it's class="section heaading" – two classes: "section" and "heaading". We style both */
         .heaading,
         .heading,
         .section.heading {
@@ -145,7 +133,6 @@
             text-decoration: none;
             font-weight: bold;
             transition: 0.2s;
-            font-family: 'Instrument Sans', sans-serif;
         }
         nav a:hover {
             color: var(--col-cyan-light);
@@ -181,7 +168,6 @@
             color: var(--col-amber);
             font-size: 1.5rem;
             margin-bottom: 0.3rem;
-            font-family: 'Cinzel', serif;
         }
 
         /* image styling */
@@ -223,11 +209,6 @@
         }
         h4 {
             color: var(--col-sunset);
-        }
-
-        /* additional font fallback for body text */
-        p, li, .character-card p, footer p {
-            font-family: 'Instrument Sans', Arial, sans-serif;
         }
     </style>
 </head>
@@ -311,7 +292,7 @@ Navigation
 <footer>
     <hr>
     <p>
-        © 2026 GTA 6 Fan Page
+        © 2026 GTA 6 Fan Page | Created for HTML Learning
     </p>
 </footer>
 </body>
