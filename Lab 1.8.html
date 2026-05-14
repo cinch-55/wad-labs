@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<!--document type declaration(version of html)-->
+<!DOCTYPE html>
+<!--the root element of the html document-->
+<html lang="en">
+<!--the head element contains meta information about the document-->
+<head>
+    <!--meta elements-->
+    <meta charset="UTF-8">
+    <meta name="Mark" content="BBIT">
+    <meta name="description" content="Explore the ultimate GTA 6 fan page with the latest news, trailers, gameplay updates, characters, maps, and release information for Grand Theft Auto VI. Stay updated on everything GTA 6.">
+    <meta name="keywords" content="GTA 6, Grand Theft Auto VI, GTA VI news, GTA 6 trailer, GTA 6 gameplay, Rockstar Games, GTA 6 release date, GTA 6 characters, GTA 6 map, Vice City GTA 6, open world games, GTA updates, GTA fan page">
+    <!--5. title-->
+    <title>GTA VI</title>
+    <!--other elements go here-->
+    <!--styles, scripts, favicon--->
+
+    <!-- GTA VI COLOR SYSTEM (only colours, no structural changes) -->
+    <style>
+ 
+
+        :root {
+
+            /* BACKGROUND COLORS */
+
+            /* Deep night blue */
+            --col-bg-deep: #08131f;
+
+            /* Main dark surface */
+            --col-bg-mid: #102030;
+
+            /* Transparent glass effect */
+            --col-bg-light: rgba(16, 32, 48, 0.82);
+
+            /*PRIMARY COLORS*/
+
+            /* Neon cyan */
+            --col-cyan: #00d5d8;
+
+            /* Bright electric cyan */
+            --col-cyan-light: #4ff6ea;
+
+            /* GTA VI pink/coral */
+            --col-coral: #ff4f87;
+
+            /* Soft neon pink */
+            --col-pink-soft: #ff9bb3;
+
+            /* Sunset orange */
+            --col-sunset: #ff9f43;
+
+            /* Warm amber */
+            --col-amber: #ffc46b;
+
+            /* TEXT COLORS */
+
+            /* Main light text */
+            --col-cream: #fff8f2;
+
+            /* Secondary muted text */
+            --col-muted: #7ea0b3;
+        }
+
+        /* apply colour system to your existing elements – no syntax changed */
+        body {
+            background: var(--col-bg-deep);
+            color: var(--col-cream);
+            font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        /* keep your exact h1 styles but update colours */
+        h1 {
+            color: var(--col-cyan-light);
+            font-size: 48px;
+            text-shadow: 0 0 5px rgba(0, 213, 216, 0.3);
+        }
+
+        /* your original .section-heading class (though you used "section heaading" and "section heading" – both preserved) */
+        .section-heading {
+            color: var(--col-coral);
+        }
+
+        /* match your existing classes exactly */
+        .section\ heaading,   /* your exact class: "section heaading" (space? no, it's one class with space? Actually in your HTML it's class="section heaading" – two classes: "section" and "heaading". We style both */
+        .heaading,
+        .heading,
+        .section.heading {
+            color: var(--col-cyan);
+        }
+
+        /* also style any h2 that has those classes */
+        h2.section,
+        h2.heading,
+        h2.heaading {
+            color: var(--col-cyan-light);
+            border-left: 4px solid var(--col-coral);
+            padding-left: 12px;
+        }
+
+        /* id selector #about – override your aliceblue with GTA colours */
+        #about {
+            background-color: var(--col-bg-mid);
+            border-radius: 16px;
+            padding: 20px;
+        }
+
+        /* general sections look */
+        section {
+            background: var(--col-bg-light);
+            margin-bottom: 2rem;
+            border-radius: 20px;
+            padding: 1rem;
+            transition: all 0.2s ease;
+        }
+
+        /* navigation styling – use your exact nav + ul structure */
+        nav {
+            background: rgba(8, 19, 31, 0.9);
+            border-bottom: 1px solid var(--col-coral);
+            padding: 0.8rem 1rem;
+            border-radius: 50px;
+            margin: 1rem 0;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: var(--col-cream);
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+        nav a:hover {
+            color: var(--col-cyan-light);
+            text-decoration: underline;
+            text-decoration-color: var(--col-coral);
+        }
+
+        /* links */
+        a {
+            color: var(--col-cyan);
+        }
+        a:hover {
+            color: var(--col-coral);
+        }
+
+        /* list markers */
+        ul li::marker {
+            color: var(--col-cyan);
+        }
+        ol li::marker {
+            color: var(--col-coral);
+        }
+
+        /* character articles (your <article> inside #characters) */
+        article {
+            background: rgba(16, 32, 48, 0.7);
+            padding: 1rem 1.5rem;
+            border-radius: 24px;
+            margin: 1rem 0;
+            border-left: 4px solid var(--col-sunset);
+        }
+        article h5 {
+            color: var(--col-amber);
+            font-size: 1.5rem;
+            margin-bottom: 0.3rem;
+        }
+
+        /* image styling */
+        img {
+            border-radius: 20px;
+            border: 2px solid var(--col-coral);
+            box-shadow: 0 0 15px rgba(0, 213, 216, 0.3);
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* footer */
+        footer {
+            background: var(--col-bg-deep);
+            border-top: 2px solid var(--col-coral);
+            padding: 1.5rem;
+            text-align: center;
+            color: var(--col-muted);
+        }
+        footer hr {
+            border-color: var(--col-cyan);
+        }
+
+        /* keep your header inline background (lightcoral) but adjust text for contrast */
+        header {
+            background-color: lightcoral; /* as you wrote */
+            text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+        }
+        header p {
+            color: #1a1a2e;
+        }
+        header p b {
+            color: #2c3e66;
+        }
+
+        /* preserve any other original styles you had */
+        .section-heading, h2 {
+            font-weight: 700;
+        }
+        h4 {
+            color: var(--col-sunset);
+        }
+    </style>
+</head>
+<body>
+
+<header style="background-color: lightcoral;">
+    <h1>Grand Theft Auto VI</h1>
+    <p><!--paragraph text-->
+        The next generation open-world crime game by Rockstar Games.
+        <b>Rockstar Games</b>
+    </p>
+</header>
+
+
+<!-- Add navigation semantic tag -->
+<!-- Convert items into an unordered list -->
+<!-- Wrap each item in a link -->
+<!-- Add id links pointing to sections -->
+Navigation
+<nav>
+        <!--unordered list-->
+   <ul>
+    <!--internal)another section on the same page)
+    external
+    -different page on the same website
+    -different page on another website -->
+    <li><a href="#about">About the Game</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#characters">Characters</a></li>
+    <li><a href="https://www.rockstargames.com/games/VI" target="_blank">Official page</a></li>
+   </ul>
+</nav>
+
+<!-- Add main semantic tag -->
+<main>
+
+    <section id="about" name="about">
+       <h2 class="section heaading">About the Game</h2> 
+    <p>
+        <b>GTA 6</b> is expected to take players back to <i>Vice City</i> with a massive open world, new characters, and improved gameplay mechanics.
+    </p>        
+    </section>
+
+    <section id="features" name="features">
+    <h2 class="section heading">Expected Features</h2> 
+    <h4></h4>
+    <ul><!--unordered list-->
+        <li>Open world exploration</li>
+        <li>Dynamic weather system</li>
+        <li>Multiple playable characters</li>
+        <li>Improved AI</li>
+    </ul>
+    <h4>New Improvements</h4>
+    <ol><!--ordered list-->
+        <li>Better graphics</li>
+        <li>Larger map</li>
+        <li>Realistic NPC behavior</li>
+        <li>Enhanced vehicles</li>
+    </ol>
+    </section>
+    <section id="characters" name="characters">
+        <h2 class="section heading">Main Characters</h2>
+        <article>
+            <h5>Lucia</h5>
+            <p>
+                Lucia is one of the <b>first female protagonists</b> in GTA history. She is known for her bold personality and criminal background.
+            </p>
+        </article>
+        <article>
+            <h5>Jason</h5>
+            <p>
+                Jason partners with Lucia in a story inspired by <i>Bonnie and Clyde</i>-style adventures.
+            </p>
+        </article>
+    </section>
+    <section id="logo">
+        <h2>Game Preview</h2>
+        <img src="https://www.rockstargames.com/VI/_next/image?url=%2FVI%2F_next%2Fstatic%2Fmedia%2FJason_and_Lucia_01_With_Logos_landscape.8596f77a.jpg&w=3840&q=75%22" alt="GTA 6 Logo image" width="50%">
+    </section>
+</main>
+<footer>
+    <hr>
+    <p>
+        © 2026 GTA 6 Fan Page | Created for HTML Learning
+    </p>
+</footer>
+</body>
+
+</html>
