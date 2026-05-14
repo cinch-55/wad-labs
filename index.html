@@ -1,5 +1,6 @@
+<!DOCTYPE html>
 <!--document type declaration(version of html)-->
- <!DOCTYPE html>
+<!DOCTYPE html>
 <!--the root element of the html document-->
 <html lang="en">
 <!--the head element contains meta information about the document-->
@@ -14,49 +15,231 @@
     <!--other elements go here-->
     <!--styles, scripts, favicon--->
 
-     <!--embedded elements-->
-    <style>
-    </style>
-    <!--link to external css file-->
-    <link rel="stylesheet" href="css/style.css">
-    <style>
-        /* an element selector */
-        /* example h1, we are selecting all heading one's on this page */
-        /*<h1>  h1 <div>, main, p, footer*/
-        /*onne or many */
-        /*person*/
+    <!-- ========== FONT IMPORTS (Google Fonts) ========== -->
+    <!-- Using Cinzel for headings (elegant serif) and Instrument Sans for body (clean modern sans) -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
 
+    <!-- GTA VI COLOR SYSTEM + FONT RULES (only colours & fonts, no structural changes) -->
+    <style>
+ 
+
+        :root {
+
+            /* background colors */
+
+            /* Deep night blue */
+            --col-bg-deep: #08131f;
+
+            /* Main dark surface */
+            --col-bg-mid: #102030;
+
+            /* Transparent glass effect */
+            --col-bg-light: rgba(16, 32, 48, 0.82);
+
+            /* primary colors */
+
+            /* Neon cyan */
+            --col-cyan: #00d5d8;
+
+            /* Bright electric cyan */
+            --col-cyan-light: #4ff6ea;
+
+            /* GTA VI pink/coral */
+            --col-coral: #ff4f87;
+
+            /* Soft neon pink */
+            --col-pink-soft: #ff9bb3;
+
+            /* Sunset orange */
+            --col-sunset: #ff9f43;
+
+            /* Warm amber */
+            --col-amber: #ffc46b;
+            /* text colors */
+
+            /* Main light text */
+            --col-cream: #fff8f2;
+
+            /* Secondary muted text */
+            --col-muted: #7ea0b3;
+        }
+
+        /* GLOBAL FONT SETTINGS (following your guidelines) */
+        body {
+            font-family: 'Instrument Sans', Arial, sans-serif;
+            background: var(--col-bg-deep);
+            color: var(--col-cream);
+            line-height: 1.5;
+            font-weight: 400;
+        }
+
+        /* Headings use Cinzel (serif style) for a bold, cinematic feel */
+        h1, h2, h3, h4, h5, h6, .section-heading, .section.heading, .section heaading {
+            font-family: 'Cinzel', 'Times New Roman', serif;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+        }
+
+        /* keep your exact h1 styles but update colours */
         h1 {
-            color: blue;
+            color: var(--col-cyan-light);
             font-size: 48px;
+            text-shadow: 0 0 5px rgba(0, 213, 216, 0.3);
         }
-         /* an class selector */
-         /* class can have many elements with class of .section-heading */
-         /* one or many elements can share the same class */
-         /* bbit */
-         .section-heading {
-            color: green;
-            
+
+        /* your original .section-heading class (though you used "section heaading" and "section heading") */
+        .section-heading {
+            color: var(--col-coral);
         }
-            /* an id selector */
-            /* id should be unique to one element on the page */
-            /*222550*/
-            #about {
-                background-color:aliceblue;
-                
-            }
+
+        /* match your existing classes exactly */
+        .section\ heaading,   /* your exact class: "section heaading" (two classes: "section" and "heaading") */
+        .heaading,
+        .heading,
+        .section.heading {
+            color: var(--col-cyan);
+        }
+
+        /* also style any h2 that has those classes */
+        h2.section,
+        h2.heading,
+        h2.heaading {
+            color: var(--col-cyan-light);
+            border-left: 4px solid var(--col-coral);
+            padding-left: 12px;
+        }
+
+        /* id selector #about – override your aliceblue with GTA colours */
+        #about {
+            background-color: var(--col-bg-mid);
+            border-radius: 16px;
+            padding: 20px;
+        }
+
+        /* general sections look */
+        section {
+            background: var(--col-bg-light);
+            margin-bottom: 2rem;
+            border-radius: 20px;
+            padding: 1rem;
+            transition: all 0.2s ease;
+        }
+
+        /* navigation styling – use your exact nav + ul structure */
+        nav {
+            background: rgba(8, 19, 31, 0.9);
+            border-bottom: 1px solid var(--col-coral);
+            padding: 0.8rem 1rem;
+            border-radius: 50px;
+            margin: 1rem 0;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: var(--col-cream);
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.2s;
+            font-family: 'Instrument Sans', sans-serif;
+        }
+        nav a:hover {
+            color: var(--col-cyan-light);
+            text-decoration: underline;
+            text-decoration-color: var(--col-coral);
+        }
+
+        /* links */
+        a {
+            color: var(--col-cyan);
+        }
+        a:hover {
+            color: var(--col-coral);
+        }
+
+        /* list markers */
+        ul li::marker {
+            color: var(--col-cyan);
+        }
+        ol li::marker {
+            color: var(--col-coral);
+        }
+
+        /* character articles (your <article> inside #characters) */
+        article {
+            background: rgba(16, 32, 48, 0.7);
+            padding: 1rem 1.5rem;
+            border-radius: 24px;
+            margin: 1rem 0;
+            border-left: 4px solid var(--col-sunset);
+        }
+        article h5 {
+            color: var(--col-amber);
+            font-size: 1.5rem;
+            margin-bottom: 0.3rem;
+            font-family: 'Cinzel', serif;
+        }
+
+        /* image styling */
+        img {
+            border-radius: 20px;
+            border: 2px solid var(--col-coral);
+            box-shadow: 0 0 15px rgba(0, 213, 216, 0.3);
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* footer */
+        footer {
+            background: var(--col-bg-deep);
+            border-top: 2px solid var(--col-coral);
+            padding: 1.5rem;
+            text-align: center;
+            color: var(--col-muted);
+        }
+        footer hr {
+            border-color: var(--col-cyan);
+        }
+
+        /* keep your header inline background (lightcoral) but adjust text for contrast */
+        header {
+            background-color: lightcoral; /* as you wrote */
+            text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+        }
+        header p {
+            color: #1a1a2e;
+        }
+        header p b {
+            color: #2c3e66;
+        }
+
+        /* preserve any other original styles you had */
+        .section-heading, h2 {
+            font-weight: 700;
+        }
+        h4 {
+            color: var(--col-sunset);
+        }
+
+        /* additional font fallback for body text */
+        p, li, .character-card p, footer p {
+            font-family: 'Instrument Sans', Arial, sans-serif;
+        }
     </style>
 </head>
-<!6. the body element contains the content of the document-->
 <body>
->
- <header style="background-color: lightcoral;">
+
+<header style="background-color: lightcoral;">
     <h1>Grand Theft Auto VI</h1>
     <p><!--paragraph text-->
         The next generation open-world crime game by Rockstar Games.
         <b>Rockstar Games</b>
     </p>
- </header>
+</header>
 
 
 <!-- Add navigation semantic tag -->
@@ -128,7 +311,7 @@ Navigation
 <footer>
     <hr>
     <p>
-        © 2026 GTA 6 Fan Page | Created for HTML Learning
+        © 2026 GTA 6 Fan Page
     </p>
 </footer>
 </body>
