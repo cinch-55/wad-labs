@@ -1,43 +1,66 @@
-/* Root Variables */
-:root{
-    --deep-blue: darkblue;
-    --light-cyan: lightcyan;
-    --soft-pink: pink;
+/* =========================
+   ROOT VARIABLES
+========================= */
+:root {
+    --primary-color: #0b3d91;   /* deep blue */
+    --hover-bg: #00bcd4;        /* cyan */
+    --hover-border: #ff69b4;    /* pink soft */
+    --text-color: #ffffff;
 }
 
-/* Navigation */
-nav{
+/* =========================
+   HEADER / NAV CONTAINER
+========================= */
+nav {
     margin-top: 10px;
 }
 
-/* UL Styling */
-nav ul{
-    list-style: none;
-    padding: 0;
+/* =========================
+   REMOVE LIST DEFAULT STYLE
+   + FLEXBOX LAYOUT
+========================= */
+nav ul {
+    list-style: none;      /* removes bullets */
     margin: 0;
+    padding: 0;
 
-    display: flex;
+    display: flex;         /* flexbox layout */
     justify-content: center;
-    gap: 10px;
+    gap: 10px;             /* spacing between items */
 }
 
-/* Link Styling */
-nav ul li a{
-    color: var(--deep-blue);
-    text-decoration: none;
+/* =========================
+   LIST ITEMS (optional reset)
+========================= */
+nav ul li {
+    margin: 0;
+    padding: 0;
+}
+
+/* =========================
+   LINKS STYLING
+========================= */
+nav ul li a {
+    text-decoration: none;     /* remove underline */
+    color: var(--primary-color);
 
     font-size: 1.1em;
     letter-spacing: 2px;
     text-transform: uppercase;
 
-    padding: 8px 12px;
+    padding: 10px 15px;
 
-    border: 1px solid var(--light-cyan);
+    border: 1px solid var(--primary-color);
     border-radius: 10px;
+
+    transition: 0.3s ease;
 }
 
-/* Hover Effect */
-nav ul li a:hover{
-    background-color: var(--light-cyan);
-    border-color: var(--soft-pink);
+/* =========================
+   HOVER EFFECT (PSEUDO CLASS)
+========================= */
+nav ul li a:hover {
+    background-color: var(--hover-bg);
+    border-color: var(--hover-border);
+    color: var(--text-color);
 }
