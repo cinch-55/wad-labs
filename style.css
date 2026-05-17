@@ -1,66 +1,162 @@
-/* =========================
-   ROOT VARIABLES
-========================= */
-:root {
-    --primary-color: #0b3d91;   /* deep blue */
-    --hover-bg: #00bcd4;        /* cyan */
-    --hover-border: #ff69b4;    /* pink soft */
-    --text-color: #ffffff;
+/* ============================================================
+GLOBAL RESET
+============================================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-/* =========================
-   HEADER / NAV CONTAINER
-========================= */
-nav {
+/* ============================================================
+PAGE BACKGROUND + TEXT
+============================================================ */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0d0d0d;
+    color: #f1f1f1;
+    line-height: 1.6;
+}
+
+/* ============================================================
+CENTER CONTAINER (MAIN LAYOUT IDEA)
+============================================================ */
+
+.container {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ============================================================
+HEADER
+============================================================ */
+
+.site-header {
+    text-align: center;
+    padding: 40px 20px;
+    background: #111;
+    border-bottom: 3px solid crimson;
+}
+
+.site-header h1 {
+    font-size: 2.5rem;
+    color: #ffcc00;
+}
+
+.site-header p {
+    margin-top: 10px;
+    color: #ccc;
+}
+
+/* ============================================================
+NAVIGATION BAR
+============================================================ */
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+    margin-top: 20px;
+    padding: 10px 0;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+
+    transition: background-color 0.3s ease;
+}
+
+.main-nav a:hover {
+    background-color: crimson;
+}
+
+/* ============================================================
+SECTION STYLE (MAIN LESSON FOCUS)
+============================================================ */
+
+.content-section {
+    margin-top: 30px;
+    padding: 20px;
+
+    background: #1a1a1a;
+    border-left: 6px solid gray;
+
+    /* smooth hover transition */
+    transition: border-color 0.5s ease;
+}
+
+/* hover effect (TRANSITION DEMO) */
+.content-section:hover {
+    border-left-color: crimson;
+}
+
+/* ============================================================
+HEADINGS
+============================================================ */
+
+h2 {
+    color: #ffcc00;
+    margin-bottom: 10px;
+}
+
+h4, h5 {
+    color: #ff9966;
     margin-top: 10px;
 }
 
-/* =========================
-   REMOVE LIST DEFAULT STYLE
-   + FLEXBOX LAYOUT
-========================= */
-nav ul {
-    list-style: none;      /* removes bullets */
-    margin: 0;
-    padding: 0;
+/* ============================================================
+LISTS
+============================================================ */
 
-    display: flex;         /* flexbox layout */
-    justify-content: center;
-    gap: 10px;             /* spacing between items */
+ul, ol {
+    padding-left: 20px;
+    margin-top: 10px;
 }
 
-/* =========================
-   LIST ITEMS (optional reset)
-========================= */
-nav ul li {
-    margin: 0;
-    padding: 0;
+/* ============================================================
+ARTICLES (CHARACTER BOXES)
+============================================================ */
+
+article {
+    margin-top: 15px;
+    padding: 15px;
+    background: #222;
+    border-radius: 6px;
+
+    transition: transform 0.3s ease, background 0.3s ease;
 }
 
-/* =========================
-   LINKS STYLING
-========================= */
-nav ul li a {
-    text-decoration: none;     /* remove underline */
-    color: var(--primary-color);
-
-    font-size: 1.1em;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-
-    padding: 10px 15px;
-
-    border: 1px solid var(--primary-color);
-    border-radius: 10px;
-
-    transition: 0.3s ease;
+article:hover {
+    transform: scale(1.03);
+    background: #2a2a2a;
 }
 
-/* =========================
-   HOVER EFFECT (PSEUDO CLASS)
-========================= */
-nav ul li a:hover {
-    background-color: var(--hover-bg);
-    border-color: var(--hover-border);
-    color: var(--text-color);
+/* ============================================================
+IMAGE STYLING
+============================================================ */
+
+img {
+    display: block;
+    margin: 15px auto;
+    border-radius: 8px;
+    max-width: 100%;
+}
+
+/* ============================================================
+FOOTER
+============================================================ */
+
+.site-footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    border-top: 1px solid #333;
+    color: #aaa;
 }
