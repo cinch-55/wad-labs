@@ -1,5 +1,5 @@
 /* =========================
-   GLOBAL STYLES
+   RESET
 ========================= */
 * {
     margin: 0;
@@ -34,14 +34,13 @@ body {
 }
 
 .site-header h1 {
-    font-size: 40px;
     color: crimson;
-    letter-spacing: 2px;
+    font-size: 40px;
 }
 
 .site-header p {
-    margin-top: 10px;
     color: #ccc;
+    margin-top: 10px;
 }
 
 /* =========================
@@ -50,7 +49,6 @@ body {
 .main-nav {
     background: #1a1a1a;
     padding: 15px;
-    margin-top: 10px;
 }
 
 .main-nav ul {
@@ -60,24 +58,24 @@ body {
     gap: 20px;
 }
 
-/* pseudo-class example */
-.main-nav a:hover {
-    color: crimson;
+/* pseudo-class */
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
 }
 
-.main-nav a {
-    text-decoration: none;
-    color: white;
-    font-weight: bold;
+.main-nav a:hover {
+    color: crimson;
 }
 
 /* =========================
    SECTIONS
 ========================= */
 .content-section {
-    padding: 30px;
-    margin-top: 20px;
     background: #15151b;
+    margin-top: 20px;
+    padding: 30px;
     border-radius: 10px;
 }
 
@@ -91,17 +89,16 @@ h2 {
 
 h3 {
     color: #ffcc00;
-    margin-top: 10px;
 }
 
 /* =========================
-   LISTS (IMPORTANT LESSON PART)
+   LIST STYLING (IMPORTANT)
 ========================= */
 ul, ol {
     margin-left: 25px;
 }
 
-/* pseudo-element example */
+/* pseudo-element */
 ul li::marker {
     color: cyan;
 }
@@ -111,22 +108,31 @@ ol li::marker {
 }
 
 /* =========================
-   IMAGE
+   IMAGE (FIX FROM LESSON)
 ========================= */
 img {
     width: 100%;
-    margin-top: 15px;
+    height: auto;
     border-radius: 10px;
-    border: 2px solid #333;
+    margin-top: 15px;
 }
 
 /* =========================
-   FOOTER
+   FOOTER (FIX FROM LESSON)
 ========================= */
 .site-footer {
     text-align: center;
     padding: 20px;
-    margin-top: 30px;
-    color: #aaa;
+    color: #888;
     font-size: 14px;
+}
+
+/* =========================
+   HR LINE FIX
+========================= */
+hr {
+    border: none;
+    height: 1px;
+    background: #444;
+    margin: 20px 0;
 }
