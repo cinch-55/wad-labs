@@ -1,128 +1,104 @@
-/* ============================================================
-   GLOBAL RESET
-============================================================ */
+/* ------------------------------
+   GTA VI FONT STYLING
+------------------------------ */
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-/* ============================================================
-   CSS VARIABLES (FROM TRANSCRIPT)
-============================================================ */
-
-:root {
-
-    /* BACKGROUND COLORS */
-    --col-bg-deep: #08131f;
-    --col-bg-mid: #102030;
-    --col-bg-light: rgba(16, 32, 48, 0.82);
-
-    /* ACCENTS */
-    --col-cyan: #00d5d8;
-    --col-cyan-light: #4ff6ea;
-    --col-coral: #ff4f87;
-    --col-pink-soft: #ff9bb3;
-    --col-sunset: #ff9f43;
-    --col-amber: #ffc46b;
-
-    /* TEXT */
-    --col-cream: #fff8f2;
-    --col-muted: #7ea0b3;
-}
-
-/* ============================================================
-   BODY (MATCHES YOUR OUTPUT STYLE)
-============================================================ */
-
+/* Body text */
 body {
-    background-color: var(--col-coral);
-    color: var(--col-cream);
-    font-family: Arial, sans-serif;
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    font-style: normal;
+
+    background-color: lightblue;
+    color: black;
     line-height: 1.6;
+
+    margin: 0;
     padding: 20px;
 }
 
-/* ============================================================
-   HEADER (simple like transcript demo)
-============================================================ */
-
+/* Header */
 header {
-    margin-bottom: 20px;
+    background-color: lightcoral;
+    text-align: center;
+    padding: 20px;
+    color: white;
 }
 
+/* Group selector for headings */
+h1,
+h2 {
+    font-family: 'Young Serif', serif;
+}
+
+/* Main heading */
 h1 {
-    color: var(--col-cream);
-    margin-bottom: 10px;
+    font-size: 40px;
+    font-weight: 400;
 }
 
-header p {
-    color: var(--col-muted);
+/* Section headings */
+h2 {
+    font-size: 30px;
+    font-weight: 400;
 }
 
-/* ============================================================
-   NAVIGATION (simple list styling like lecture)
-============================================================ */
+/* Smaller headings */
+h3 {
+    font-family: 'Young Serif', serif;
+    font-size: 24px;
+}
+
+/* Navigation */
+nav {
+    background-color: pink;
+    padding: 15px;
+}
 
 nav ul {
-    list-style: disc;
-    margin-left: 20px;
-    margin-top: 10px;
+    list-style-type: none;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 20px;
 }
 
 nav a {
-    color: var(--col-cyan);
-    text-decoration: underline;
+    text-decoration: none;
+    color: darkblue;
+    font-weight: bold;
 }
 
 nav a:hover {
-    color: var(--col-coral);
+    color: red;
 }
 
-/* ============================================================
-   HEADINGS
-============================================================ */
-
-h2 {
-    color: var(--col-amber);
+/* Sections */
+section {
+    background-color: white;
+    padding: 20px;
     margin-top: 20px;
 }
 
-h4, h5 {
-    color: var(--col-cyan-light);
-    margin-top: 10px;
-}
-
-/* ============================================================
-   LISTS
-============================================================ */
-
-ul, ol {
-    margin-left: 30px;
-    margin-top: 10px;
-}
-
-li {
-    margin-bottom: 5px;
-}
-
-/* ============================================================
-   IMAGE (simple like lecture demo)
-============================================================ */
-
-img {
-    width: 60%;
-    display: block;
+/* Character cards */
+article {
+    background-color: lightgray;
+    padding: 15px;
     margin-top: 15px;
 }
 
-/* ============================================================
-   FOOTER
-============================================================ */
+/* Image */
+img {
+    max-width: 100%;
+    height: auto;
+}
 
+/* Footer */
 footer {
-    margin-top: 20px;
+    background-color: black;
+    color: white;
     text-align: center;
-    color: var(--col-muted);
+    padding: 15px;
+    margin-top: 20px;
 }
