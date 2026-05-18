@@ -1,128 +1,189 @@
-/* ============================================================
-   GLOBAL RESET
-============================================================ */
-
+/* =========================
+   RESET
+========================= */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* ============================================================
-   CSS VARIABLES (FROM TRANSCRIPT)
-============================================================ */
-
-:root {
-
-    /* BACKGROUND COLORS */
-    --col-bg-deep: #08131f;
-    --col-bg-mid: #102030;
-    --col-bg-light: rgba(16, 32, 48, 0.82);
-
-    /* ACCENTS */
-    --col-cyan: #00d5d8;
-    --col-cyan-light: #4ff6ea;
-    --col-coral: #ff4f87;
-    --col-pink-soft: #ff9bb3;
-    --col-sunset: #ff9f43;
-    --col-amber: #ffc46b;
-
-    /* TEXT */
-    --col-cream: #fff8f2;
-    --col-muted: #7ea0b3;
+/* =========================
+   PAGE BACKGROUND
+========================= */
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: #fff7f7;
+    color: #222;
 }
 
-/* ============================================================
-   BODY (MATCHES YOUR OUTPUT STYLE)
-============================================================ */
-
-body {
-    background-color: var(--col-coral);
-    color: var(--col-cream);
-    font-family: Arial, sans-serif;
-    line-height: 1.6;
+/* =========================
+   CONTAINER
+========================= */
+.container {
+    max-width: 1100px;
+    margin: auto;
     padding: 20px;
 }
 
-/* ============================================================
-   HEADER (simple like transcript demo)
-============================================================ */
-
-header {
-    margin-bottom: 20px;
+/* =========================
+   HEADER SECTION
+========================= */
+.header {
+    text-align: center;
+    padding: 40px 20px 20px;
 }
 
-h1 {
-    color: var(--col-cream);
+/* BIG TITLE LIKE IMAGE */
+.header h1 {
+    font-size: 3rem;
+    letter-spacing: 3px;
+    color: #ff4f87;
+    font-weight: 800;
+}
+
+/* TAGLINE */
+.tagline {
+    margin-top: 10px;
+    font-size: 1rem;
+    color: #444;
+}
+
+/* =========================
+   NAVIGATION (PILL STYLE)
+========================= */
+.nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+/* BUTTON LOOK */
+.nav a {
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 25px;
+    border: 2px solid #ff4f87;
+    color: #ff4f87;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.nav a:hover {
+    background: #ff4f87;
+    color: white;
+}
+
+/* ACTIVE LOOK (like CHARACTER selected) */
+.nav a:focus,
+.nav a:active {
+    background: #00c2c7;
+    border-color: #00c2c7;
+    color: white;
+}
+
+/* =========================
+   MAIN CONTENT CARD (DARK BOX)
+========================= */
+main {
+    margin-top: 30px;
+    background: #2f3b45;
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* SECTION SPACING */
+section {
+    margin-bottom: 30px;
+}
+
+/* SECTION TITLES */
+h2 {
+    color: #ff9f43;
     margin-bottom: 10px;
 }
 
-header p {
-    color: var(--col-muted);
-}
-
-/* ============================================================
-   NAVIGATION (simple list styling like lecture)
-============================================================ */
-
-nav ul {
-    list-style: disc;
-    margin-left: 20px;
-    margin-top: 10px;
-}
-
-nav a {
-    color: var(--col-cyan);
-    text-decoration: underline;
-}
-
-nav a:hover {
-    color: var(--col-coral);
-}
-
-/* ============================================================
-   HEADINGS
-============================================================ */
-
-h2 {
-    color: var(--col-amber);
-    margin-top: 20px;
-}
-
-h4, h5 {
-    color: var(--col-cyan-light);
-    margin-top: 10px;
-}
-
-/* ============================================================
-   LISTS
-============================================================ */
-
-ul, ol {
-    margin-left: 30px;
-    margin-top: 10px;
-}
-
-li {
-    margin-bottom: 5px;
-}
-
-/* ============================================================
-   IMAGE (simple like lecture demo)
-============================================================ */
-
-img {
-    width: 60%;
-    display: block;
+h3 {
     margin-top: 15px;
+    margin-bottom: 10px;
+    color: #f1f1f1;
 }
 
-/* ============================================================
-   FOOTER
-============================================================ */
+/* =========================
+   LIST STYLING
+========================= */
+ul, ol {
+    padding-left: 20px;
+    line-height: 1.6;
+}
 
-footer {
-    margin-top: 20px;
+/* =========================
+   CHARACTER GRID
+========================= */
+.character-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+/* CARD STYLE */
+.character-grid article {
+    background: rgba(255,255,255,0.08);
+    padding: 15px;
+    border-radius: 12px;
+}
+
+/* =========================
+   IMAGE
+========================= */
+.preview-img {
+    width: 100%;
+    border-radius: 12px;
+    margin-top: 10px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
     text-align: center;
-    color: var(--col-muted);
+    margin-top: 25px;
+    padding: 15px;
+    color: #666;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+@media screen and (max-width: 768px) {
+
+    .header h1 {
+        font-size: 2.2rem;
+    }
+
+    .nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .character-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    main {
+        padding: 15px;
+    }
+
+    .nav a {
+        width: 100%;
+        text-align: center;
+    }
 }
