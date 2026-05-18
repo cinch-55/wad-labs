@@ -1,124 +1,128 @@
-/* ==========================
-   BASIC CSS WITH SIMPLE COLOURS
-========================== */
+/* ============================================================
+   GLOBAL RESET
+============================================================ */
 
-/* Reset */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Body */
+/* ============================================================
+   CSS VARIABLES (FROM TRANSCRIPT)
+============================================================ */
+
+:root {
+
+    /* BACKGROUND COLORS */
+    --col-bg-deep: #08131f;
+    --col-bg-mid: #102030;
+    --col-bg-light: rgba(16, 32, 48, 0.82);
+
+    /* ACCENTS */
+    --col-cyan: #00d5d8;
+    --col-cyan-light: #4ff6ea;
+    --col-coral: #ff4f87;
+    --col-pink-soft: #ff9bb3;
+    --col-sunset: #ff9f43;
+    --col-amber: #ffc46b;
+
+    /* TEXT */
+    --col-cream: #fff8f2;
+    --col-muted: #7ea0b3;
+}
+
+/* ============================================================
+   BODY (MATCHES YOUR OUTPUT STYLE)
+============================================================ */
+
 body {
-    background-color: lightblue;
+    background-color: var(--col-coral);
+    color: var(--col-cream);
     font-family: Arial, sans-serif;
-    color: black;
     line-height: 1.6;
+    padding: 20px;
 }
 
-/* Header */
+/* ============================================================
+   HEADER (simple like transcript demo)
+============================================================ */
+
 header {
-    background-color: lightcoral;
-    color: white;
-    text-align: center;
-    padding: 20px;
+    margin-bottom: 20px;
 }
 
-header h1 {
-    font-size: 40px;
-}
-
-header p {
-    font-size: 18px;
-}
-
-/* Navigation */
-nav {
-    background-color: pink;
-    padding: 15px;
-}
-
-nav ul {
-    list-style-type: none;
-    text-align: center;
-}
-
-nav ul li {
-    display: inline;
-    margin: 15px;
-}
-
-nav a {
-    text-decoration: none;
-    color: darkblue;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: red;
-}
-
-/* Sections */
-section {
-    background-color: white;
-    margin: 20px;
-    padding: 20px;
-    border-radius: 10px;
-}
-
-/* Section headings */
-h2 {
-    color: darkred;
+h1 {
+    color: var(--col-cream);
     margin-bottom: 10px;
 }
 
-h4 {
-    color: darkgreen;
+header p {
+    color: var(--col-muted);
 }
 
-/* About section */
-#about {
-    background-color: aliceblue;
-}
+/* ============================================================
+   NAVIGATION (simple list styling like lecture)
+============================================================ */
 
-/* Character articles */
-article {
-    background-color: lightgray;
-    padding: 15px;
-    margin-top: 15px;
-    border-left: 5px solid coral;
-}
-
-article h5 {
-    color: darkblue;
-    font-size: 22px;
-}
-
-/* Lists */
-ul {
+nav ul {
+    list-style: disc;
     margin-left: 20px;
+    margin-top: 10px;
 }
 
-ol {
-    margin-left: 20px;
+nav a {
+    color: var(--col-cyan);
+    text-decoration: underline;
 }
 
-/* Image */
+nav a:hover {
+    color: var(--col-coral);
+}
+
+/* ============================================================
+   HEADINGS
+============================================================ */
+
+h2 {
+    color: var(--col-amber);
+    margin-top: 20px;
+}
+
+h4, h5 {
+    color: var(--col-cyan-light);
+    margin-top: 10px;
+}
+
+/* ============================================================
+   LISTS
+============================================================ */
+
+ul, ol {
+    margin-left: 30px;
+    margin-top: 10px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+/* ============================================================
+   IMAGE (simple like lecture demo)
+============================================================ */
+
 img {
-    width: 50%;
-    border: 3px solid black;
-    border-radius: 10px;
+    width: 60%;
+    display: block;
+    margin-top: 15px;
 }
 
-/* Footer */
+/* ============================================================
+   FOOTER
+============================================================ */
+
 footer {
-    background-color: black;
-    color: white;
+    margin-top: 20px;
     text-align: center;
-    padding: 15px;
-}
-
-footer hr {
-    border: 1px solid white;
+    color: var(--col-muted);
 }
