@@ -209,7 +209,7 @@ main i{
 
 h2{
     color: var(--col-sunset);
-    /*shorthand version*/
+    /*shorthand version of this*/
     border-bottom: 2px solid var(--col-amber);
     /*longhand version*/
     border-bottom-width: 2px;   
