@@ -158,3 +158,61 @@ nav ul li:hover{
     background-color: var(--col-cyan);
     border-color: var(--col-pink-soft);
 }
+
+main{
+    /*allow responsive from 0-960px and center content*/
+    max-width: 960px;
+
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+section{
+    margin-bottom: 30px;
+    padding: 32px;
+    background-color: var(--col-bg-light);
+    border-radius: 5px;
+    border-left-style: solid;
+    border-left-color: var(--col-coral);
+    border-width: 7px;
+    /* transitions*/
+    /*longhand version*/
+    transition-property: border-color;
+    transition-duration: 2s;
+    transition-timing-function: ease;
+    /*shorthand version*/
+    transition: border-color 2s ease;
+}
+section:hover{
+    border-left-color: var(--col-cyan);
+}
+
+p{
+    color: var(--col-cream);
+    font-size: 1.1em;/* 1.1 * 16px, parent font size */
+    line-height: 1.8;
+}
+
+h5{
+    color: var(--col-amber);
+}
+
+main b{
+    color: var(--col-coral);
+}
+
+main i{
+    color: var(--col-cyan);
+}
+
+h2{
+    color: var(--col-sunset);
+    /*shorthand version*/
+    border-bottom: 2px solid var(--col-amber);
+    /*longhand version*/
+    border-bottom-width: 2px;   
+    border-bottom-style: solid;
+    border-bottom-color: var(--col-amber);
+}
