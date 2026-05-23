@@ -190,7 +190,7 @@ section:hover{
 }
 
 p, h4{
-    color: var(--col-cream);
+    color: var(--col-pink-soft);
     font-size: 1.1em;/* 1.1 * 16px, parent font size */
     line-height: 1.8;
 }
@@ -239,4 +239,20 @@ main ul li::marker{
 
 main ol li::marker{
     color: var(--col-coral);
+}
+img{
+    max-width: 100%;/*parent width*/
+    border-radius: 10px;
+}
+
+footer{
+    text-align: center;
+}
+
+footer p{
+    color: var(--col-muted);
+}
+
+hr{
+    border: 1px solid var(--col-cyan);
 }
