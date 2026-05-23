@@ -256,3 +256,13 @@ footer p{
 hr{
     border: 1px solid var(--col-cyan);
 }
+/*Characters grid*/
+.character-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;/*2 equal columns*/
+    gap: 10px;
+}
+
+article h4{
+    border-bottom:2px solid var(--col-coral);
+}
