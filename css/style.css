@@ -189,7 +189,7 @@ section:hover{
     border-left-color: var(--col-cyan);
 }
 
-p{
+p, h4{
     color: var(--col-cream);
     font-size: 1.1em;/* 1.1 * 16px, parent font size */
     line-height: 1.8;
@@ -215,4 +215,28 @@ h2{
     border-bottom-width: 2px;   
     border-bottom-style: solid;
     border-bottom-color: var(--col-amber);
+}
+
+main ul, main ol{
+    color: var(--col-cream);
+    padding-left: 24px;
+}
+
+main li{
+    margin-left: 4px;
+}
+
+/*pseudo-class selector (selects the first letter of each paragraph)*/
+li:first-child{
+    color: var(--col-pink-soft);
+    font-weight: bold;
+}
+
+/*psedo-element selector (selects the first letter of each paragraph)*/
+main ul li::marker{
+    color: var(--col-cyan);
+}
+
+main ol li::marker{
+    color: var(--col-coral);
 }
