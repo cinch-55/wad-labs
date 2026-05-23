@@ -115,9 +115,46 @@ header h1{
 }
 /* 
 Direct child selector (only elements that are direct children of another element)*/
-
 header b{
     color: var(--col-sunset);
     letter-spacing: 2px;
     font-size: 0.95em;/* 0.95 * 16px, parent font size */
+}
+nav{
+    margin-top: 20px;
+
+
+}
+/* group selector (selects all ul and ol elements)*/
+nav ul{
+    list-style:none ;
+    padding: 0;/* for all top,left,bottom,right*/
+    margin:0;/* for all top,left,bottom,right*/
+    /* change display to flex*/
+    display: flex;
+    justify-content: center;/* center items horizontally*/
+    gap: 10px;/* space between items*/
+}
+/* descendant selector (selects all li elements within nav ul)*/
+/* instead we can use direct child selector nav > ul > li if we only want to target direct children of ul and not nested lists*/
+nav ul li{
+    color: var(--col-bg-deep);
+    text-decoration: none;
+    font-size: 1.1em;/* 1.1 * 16px, parent font size */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    /* value for:padding t0p=8px, right=12px, bottom=8px, left=12px*/ 
+    padding: 8px 12px;/* top/bottom left/right */
+    border: 1px solid var(--col-cyan-light);
+    /*longhand version*/
+    border-width: 1px;
+    border-style: solid;
+    border-color: var(--col-cyan-light);
+
+    border-radius: 8px;
+}
+/*pseudo-class selector (selects elements based on their state):hover,:root*/
+nav ul li:hover{
+    background-color: var(--col-cyan);
+    border-color: var(--col-pink-soft);
 }
