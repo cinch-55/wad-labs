@@ -65,12 +65,59 @@ Variables defined here become available everywhere in the stylesheet.
 }
 body {
     font-family:'Bubblegum Sans', sans-serif;
-    font-size: 12px;
+    font-size: 16px;
     font-weight: 400;
     font-style: normal;
+    background-color: var(--col-cream);
+    /*shorthand rule version*/
+    margin: 0;
+    /* longhand version*/
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    line-height: 1.7;
 }
 /* group selectors */
 h1, h2 {
     font-family: 'DotGothic16', cursive;
 
+}
+header{
+    /*box model properties(padding)*/
+    padding-top: 5px;
+    padding-bottom: 20px;
+
+    /*box model properties(border)*/
+    border-bottom-width: 2px;
+    border-bottom-style: solid;
+    border-bottom-color: var(--col-cyan);
+
+    text-align: center;
+}
+/* various ways of selecting main heading (h1) given our html
+h1(element)
+#mainHeading(id)
+.headings(class)
+*/
+/* descendant selector (all elements within another element)*/
+header h1{
+    font-size: 3.5em;/* 3.5 *16px ,parent font size*/
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    color: var(--col-coral);
+
+    /*box model properties(margin)*/
+    margin-left: 8px;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-right: 0;
+}
+/* 
+Direct child selector (only elements that are direct children of another element)*/
+
+header b{
+    color: var(--col-sunset);
+    letter-spacing: 2px;
+    font-size: 0.95em;/* 0.95 * 16px, parent font size */
 }
