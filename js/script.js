@@ -1,5 +1,5 @@
-let age = 20,
-var course = "BBIT",
+let age = 20
+var course = "BBIT"
 const university = "Strathmore";
 
 if(true){
