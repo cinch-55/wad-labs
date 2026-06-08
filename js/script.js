@@ -18,10 +18,8 @@ console.log(day);
 function calculateArea(height, width) {
     if (height == null) {
         console.log("Height missing!");
-        return;
     } else if (width == null) {
         console.log("Width missing!");
-        return;
     } else {
       area = height * width;
     }
