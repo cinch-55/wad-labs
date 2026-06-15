@@ -122,3 +122,30 @@ console.log(Object.keys(student));
 console.log(Object.values(student));
 // getting the both  keys and values  of an object as an array
 console.log(Object.entries(student));
+
+
+/*DOM - Document Object Model*/
+console.log(document);
+
+// Elements on our page (variables)
+const heading = document.querySelector("#mainHeading");
+console.log(heading);
+
+const previewImage = document.querySelector("img");
+console.log(previewImage);
+
+const aboutSection = document.getElementById("about");
+console.log(aboutSection);
+
+//all sections
+const allSections = document.querySelectorAll("section");
+console.log(allSections);
+
+const allNavLinks = document.querySelectorAll("nav a");
+console.log(allNavLinks);
+//getting element
+let aboutParagraph = document.querySelector("#about p");
+
+//change its text 
+aboutParagraph.textContent = "This text was changed!";
+aboutParagraph.style.color = "red";
