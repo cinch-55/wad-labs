@@ -148,4 +148,4 @@ let aboutParagraph = document.querySelector("#about p");
 
 //change its text 
 aboutParagraph.textContent = "This text was changed!";
-aboutParagraph.style.color = "red";
+aboutParagraph.style.color = "blue";

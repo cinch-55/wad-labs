@@ -479,6 +479,6 @@ textarea {
 
    .dynamic-list li {
         flex-direction: column;
-        align-items: stretch;
+        align-items: stretch ;
    }
 }
