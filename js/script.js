@@ -101,6 +101,7 @@ console.log('My name is',
     student["admission number"],   
     "university"
 );
+//TODO
 //a method in the object
 student.addAttendance(); //add attendance by 1
 console.log(student.attendance); //21
@@ -116,6 +117,8 @@ bbit_2b_students.forEach(function(student) {
     console.log(student.name);
 });
 // getting the keys of an object as an array
-console.log(bbit_2b_students.values().toArray())
+console.log(Object.keys(student));
+// getting the values of an object as an array
+console.log(Object.values(student));
 // getting the both  keys and values  of an object as an array
-console.log(bbit_2b_students.entries().toArray())
+console.log(Object.entries(student));
