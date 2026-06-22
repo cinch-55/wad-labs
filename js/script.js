@@ -1,9 +1,11 @@
-// Variables
+// ==================== VARIABLES ====================
+
 let age = 20;
 var course = "BBIT";
 const university = "Strathmore";
 
-// Scope Example
+// ==================== SCOPE EXAMPLE ====================
+
 if (true) {
     let time = "10:00 AM";
     var day = "4th";
@@ -12,7 +14,8 @@ if (true) {
 
 console.log(day);
 
-// Function to calculate area of a rectangle
+// ==================== FUNCTIONS ====================
+
 function calculateArea(height, width) {
 
     if (height == null) {
@@ -25,8 +28,7 @@ function calculateArea(height, width) {
         return null;
     }
 
-    let area = height * width;
-    return area;
+    return height * width;
 }
 
 console.log(calculateArea(20, 3));
@@ -34,8 +36,8 @@ console.log(calculateArea(20));
 console.log(calculateArea());
 
 // Function Expression
-const add = function (number_1, number_2) {
-    return number_1 + number_2;
+const add = function (number1, number2) {
+    return number1 + number2;
 };
 
 console.log(add(4, 2));
@@ -45,161 +47,258 @@ const multiply = (x, y) => x * y;
 
 console.log(multiply(2, 5));
 
-// Arrays
+// ==================== ARRAYS ====================
+
 const scores = [45, 56, 67, 67, 78];
 
-console.log(scores[4]);
-console.log(scores[2]);
 console.log(scores[0]);
 console.log(scores[1]);
+console.log(scores[2]);
 
-let student_names = [
-    "omondi",
-    "wafula",
-    "kiprotich",
-    "nyambane",
-    "toipan"
+let studentNames = [
+    "Omondi",
+    "Wafula",
+    "Kiprotich",
+    "Nyambane",
+    "Toipan"
 ];
 
-console.log(student_names[2]);
+console.log(studentNames[2]);
 
-let governors = [
-    [47, "Johnson Sakaja"],
-    [1, "AbdullSwamad Sheriff"],
-    [21, "Irungu Kangata"]
-];
+let doubledScores = scores.map(score => score * 2);
 
-console.log(
-    "The governor of county number " +
-    governors[1][0] +
-    " is " +
-    governors[1][1]
-);
+console.log(doubledScores);
 
-// Map
-let double = scores.map(score => score * 2);
-console.log(double);
-
-// Array Properties
-console.log("The class has " + student_names.length + " students");
-console.log("Kenya has " + governors.length + " governors");
-
-// Loops
-for (let index in scores) {
-    console.log(scores[index]);
-}
-
+// For Of Loop
 for (let score of scores) {
     console.log(score);
 }
 
+// forEach
 scores.forEach(function (score) {
-    console.log("Score: " + score);
+    console.log("Score:", score);
 });
 
-// Object
+// ==================== OBJECT ====================
+
 const student = {
+
     name: "Mark",
     age: 20,
-    passed: true,
     grade: "A",
-    "admission number": "222550",
-    course: "BBIT",
-    group: "2A",
     attendance: 20,
 
     addAttendance: function () {
         this.attendance++;
     }
+
 };
 
-console.log(
-    "My name is",
-    student.name,
-    "from",
-    student["admission number"],
-    "university"
-);
-
-// Call object method
 student.addAttendance();
+
 console.log(student.attendance);
 
 // Array of Objects
-let bbit_2b_students = [
-    { adm: 222550, name: "Mark" },
-    { adm: 222551, name: "Eddie" },
-    { adm: 222552, name: "Cyril" }
+
+let students = [
+
+    {
+        adm: 222550,
+        name: "Mark"
+    },
+
+    {
+        adm: 222551,
+        name: "Eddie"
+    },
+
+    {
+        adm: 222552,
+        name: "Cyril"
+    }
+
 ];
 
-// Print all student names
-bbit_2b_students.forEach(function (student) {
+students.forEach(function (student) {
+
     console.log(student.name);
+
 });
 
 // Object Methods
+
 console.log(Object.keys(student));
 console.log(Object.values(student));
 console.log(Object.entries(student));
 
-/* DOM - Document Object Model */
 
-console.log(document);
+// ==================================================
+// DOM AND EVENTS
+// ==================================================
 
-// Select Elements
-const heading = document.querySelector("#mainHeading");
-console.log(heading);
+document.addEventListener("DOMContentLoaded", function () {
 
-const previewImage = document.querySelector("img");
-console.log(previewImage);
+    console.log(document);
 
-const aboutSection = document.getElementById("about");
-console.log(aboutSection);
+    // ==================== SELECT ELEMENTS ====================
 
-const allSections = document.querySelectorAll("section");
-console.log(allSections);
+    const heading = document.querySelector("#mainHeading");
 
-const allNavLinks = document.querySelectorAll("nav a");
-console.log(allNavLinks);
+    const previewImage = document.querySelector("img");
 
-// About Paragraph
-let aboutParagraph = document.querySelector("#about p");
+    const aboutSection = document.getElementById("about");
 
-aboutParagraph.textContent = "This text was changed!";
-aboutParagraph.style.color = "blue";
+    const allSections = document.querySelectorAll("section");
 
-// Update Image Attributes
-previewImage.setAttribute("title", "This is the title of the image");
-previewImage.setAttribute("alt", "This is the alternate text of the image");
+    const allNavLinks = document.querySelectorAll("nav a");
 
-console.log(previewImage.alt);
-console.log(previewImage.title);
+    // ==================== CHANGE PARAGRAPH ====================
 
+    let aboutParagraph = document.querySelector("#about p");
 
-let changeTextBtn = document.querySelector("#changeTextBtn");
-let demoText = document.querySelector("#demoText");
+    aboutParagraph.textContent =
+        "GTA VI is expected to bring a larger map and better gameplay.";
 
-changeTextBtn.addEventListener("click", function () {
-    console.log("Someone clicked me");
-    demoText.textContent ="I have been changed when you clicked";
-    demoText.style.color = "orange";
-    demoText.style.fontSize = "10px";
-});
+    aboutParagraph.style.color = "blue";
 
-// use case 2
-let highlightSectionBtn = document.querySelector("#highlightSectionBtn");
-highlightSectionBtn.addEventListener("click", function () {
-    //one
-    document.querySelectorAll("section").classList.toggle("section-highlight");
-    //highlight all the section
-    //document.querySelectorAll("section").classList.toggle("section-highlight");
-    document.querySelectorAll("section").forEach(function (section) {
-        section.classList.toggle("section-highlight");
+    // ==================== IMAGE ATTRIBUTES ====================
+
+    previewImage.setAttribute(
+        "title",
+        "This is GTA VI"
+    );
+
+    previewImage.setAttribute(
+        "alt",
+        "GTA VI image"
+    );
+
+    // ==================== CHANGE TEXT BUTTON ====================
+
+    let changeTextBtn = document.querySelector("#changeTextBtn");
+
+    let demoText = document.querySelector("#demoText");
+
+    changeTextBtn.addEventListener("click", function () {
+
+        demoText.textContent =
+            "I have been changed when you clicked.";
+
+        demoText.style.color = "orange";
+
+        demoText.style.fontSize = "25px";
+
     });
-})
-//get the textbox with id nameInput
-document.querySelector("#nameInput").addEventListener("input", function (event) {
-    
-    document.querySelector("#LiveOutput").textContent = 
-    "Hello " + document.querySelector("#nameInput").value + "!";
-});
+
+    // ==================== HIGHLIGHT BUTTON ====================
+
+    let highlightSectionsBtn =
+        document.querySelector("#highlightSectionsBtn");
+
+    highlightSectionsBtn.addEventListener("click", function () {
+
+        document.querySelectorAll("section")
+            .forEach(function (section) {
+
+                section.classList.toggle("section-highlight");
+
+            });
+
+    });
+
+    // ==================== LIVE INPUT ====================
+
+    document.querySelector("#nameInput")
+        .addEventListener("input", function () {
+
+            let name = document.querySelector("#nameInput").value;
+
+            document.querySelector("#nameOutput")
+                .textContent = "Hello " + name + "!";
+
+        });
+
+    // ==================== CHARACTER COUNTER ====================
+
+    let commentInput = document.querySelector("#commentInput");
+
+    let charCount = document.querySelector("#charCount");
+
+    commentInput.addEventListener("input", function () {
+
+        let count = commentInput.value.length;
+
+        charCount.textContent =
+            "Characters typed: " + count;
+
+        if (count > 60) {
+
+            charCount.style.color = "red";
+
+        } else {
+
+            charCount.style.color = "black";
+
+        }
+
+    });
+
+    // ==================== KEYBOARD EVENT ====================
+
+    let keyOutputParagraph =
+        document.querySelector("#keyOutput");
+
+    document.addEventListener("keydown", function (event) {
+
+        keyOutputParagraph.textContent =
+            "You pressed: " + event.key;
+
+    });
+
+    // ==================== WISHLIST ====================
+
+    let wishlistInput =
+        document.querySelector("#wishlistInput");
+
+    let wishlistButton =
+        document.querySelector("#wishlistForm button");
+
+    let wishlistItems =
+        document.querySelector("#wishlistItems");
+
+    wishlistButton.addEventListener("click", function (event) {
+
+        event.preventDefault();
+
+        let wishlistInputValue =
+            wishlistInput.value.trim();
+
+        if (wishlistInputValue !== "") {
+
+            let li = document.createElement("li");
+
+            let button =
+                document.createElement("button");
+
+            button.textContent = "Delete";
+
+            button.addEventListener("click", function () {
+
+                li.remove();
+
+            });
+
+            li.textContent = wishlistInputValue + " ";
+
+            li.appendChild(button);
+
+            wishlistItems.appendChild(li);
+
+            wishlistInput.value = "";
+
+        }
+
+    });
+
+
+    });
