@@ -181,12 +181,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     changeTextBtn.addEventListener("click", function () {
 
-        demoText.textContent =
-            "I have been changed when you clicked.";
 
-        demoText.style.color = "orange";
-
-        demoText.style.fontSize = "25px";
 
     });
 
@@ -281,6 +276,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 document.createElement("button");
 
             button.textContent = "Delete";
+            li.textContent = wishlistInputValue;
 
             button.addEventListener("click", function () {
 
@@ -288,17 +284,77 @@ document.addEventListener("DOMContentLoaded", function () {
 
             });
 
-            li.textContent = wishlistInputValue + " ";
-
             li.appendChild(button);
-
+            //we append the list to the ul
             wishlistItems.appendChild(li);
-
+            //finally we clear what the user typed in the input field
             wishlistInput.value = "";
 
         }
 
     });
 
+    // case 6b - removing items from the wishlist
+    let deleteButtons = document.querySelectorAll("#wishlistItems button");
+    console.log(deleteButtons);
+    //iterate a.ka. loop through the buttons
+    deleteButtons.forEach(button => {
+        //console.log ("delete button clicked");
+        //how domwe get the first list item in an unordered list
+        //given that ul has an id of #wishlistItems
+        //#wishlistItems li
+        //#wishlistItems>li
+        //wishlistItems li:first
 
+        //querySelectorAll returns the first matching element 
+        //let first_li = document.querySelector("#wishlistItems li");// first one
+        //first_li.remove();
+
+        this.closest("li").remove();
+        //button.parentElement.remove();
     });
+});
+//case 7 - submit form / validation
+//show what someone filled in the form
+let submitButton = document.querySelector("#feedbackForm button");
+let feedbackForm = document.querySelector("#feedbackForm");
+feedbackForm.addEventListener("submit", event => {
+    //prevent the form from being submitted formally
+    event.preventDefault();
+    //console.log("submit button clicked");
+
+    //get the values filled in the form
+    const name = document.querySelector("#fanName").value;
+    const email = document.querySelector("#fanEmail").value;
+    const message = document.querySelector("#fanMessage").value;
+
+    feedbackOutput.innerHTML = 
+    "<strong>  Fan Feedback submitted:</strong><br>" +
+    "<p>Name: " + name + "</p>" +
+    "<p>Email: " + email + "</p>" +
+    "<p>Message: " + message + "</p>"
+    ;
+    //
+    name.value = "";
+    email.value = "";
+    message.value = "";
+    //
+    feedbackOutput.classList.add("success-text");
+});
+
+//forgotten
+let resetBtn = document.querySelector("#resetBtn");
+resetBtn.addEventListener("click", event => {
+         demoText.textContent =
+            "click the button to modify this text using JS";
+
+        demoText.style.color = "black";
+
+        demoText.style.fontSize = "16px";
+        //undo the highlight of sections
+        //toggle will remove if present or add if absent
+        document.querySelectorAll("section").forEach(function (section) {
+            //section.classList.toggle("section-highlight");
+            section.classList.remove("section-highlight");
+});
+});
