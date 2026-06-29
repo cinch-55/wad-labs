@@ -312,7 +312,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         this.closest("li").remove();
         //button.parentElement.remove();
-    });
+    } );
 });
 //case 7 - submit form / validation
 //show what someone filled in the form
